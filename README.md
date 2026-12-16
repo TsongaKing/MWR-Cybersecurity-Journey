@@ -15,7 +15,8 @@ A documentation of my cybersecurity learning journey through the MWR CyberSec pr
 |------|-------|--------|
 | Week 1-5 | Fundamentals | ✅ Completed |
 | Week 6 | DOM & DOM-based XSS | ✅ Completed |
-| Capstone | TBD | 🔄 In Progress |
+| Juice Shop | OWASP Juice Shop challenges | ✅ Completed |
+| Capstone | Black-box web application penetration test | ✅ Completed (certificate of completion) |
 
 ---
 
@@ -40,15 +41,11 @@ A documentation of my cybersecurity learning journey through the MWR CyberSec pr
 ```
 MWR-Cybersecurity-Journey/
 ├── README.md
-├── Week-6-DOM-XSS/
-│   ├── writeup.md        # Theory and TryHackMe challenge writeup
-│   └── methodology.md    # Attack methodology notes
-├── Juice-Shop/
-│   ├── writeup.md        # OWASP Juice Shop challenge writeup
-│   └── methodology.md    # Enumeration and exploitation notes
-└── Resources/
-    └── useful-links.md   # Curated learning resources
+├── Week-6-DOM-XSS-writeup.md   # Theory and TryHackMe challenge writeup
+└── Juice-Shop-writeup.md       # OWASP Juice Shop challenge writeup
 ```
+
+Later weeks have their own repos: [Week 9: File upload and RCE](https://github.com/TsongaKing/MWR-CyberSec-Virtual-Internship-Week-9) · [Week 10: Injection attacks](https://github.com/TsongaKing/MWR-Internship-Week10)
 
 ---
 
